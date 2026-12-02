@@ -4,7 +4,7 @@
 // Keeping data outside the routes makes it easy to replace with a database later.
 const about = {
   id: 'about-001',
-  name: 'Mishael Sema',
+  name: 'Georgelle',
   headline: 'Aspiring Back-End Developer',
   summary:
     'I am learning Node.js, Express, and API design. This API exposes my profile, skills, contact form, and search.',
