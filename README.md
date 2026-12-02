@@ -144,7 +144,7 @@ GET /about
   "success": true,
   "data": {
     "id": "about-001",
-    "name": "Georgelle",
+    "name": "Georgele",
     "headline": "Aspiring Back-End Developer",
     "summary": "I am learning Node.js, Express, and API design. This API exposes my profile, skills, contact form, and search.",
     "location": "Not specified",
